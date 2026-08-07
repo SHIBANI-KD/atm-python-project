@@ -1,3 +1,6 @@
+import os
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
 import datetime
 import getpass
 def line():
@@ -49,7 +52,7 @@ def save_pin(new_pin):
 def load_balance():
     try:   #try read balance from file
         with open("acc_balance.txt","r") as f:
-            return int(f.read())
+            return int(f.read().strip())
     except FileNotFoundError:   #if file doesn't exist,start with default balance
         return 1000
 def save_balance(balance):
@@ -92,9 +95,11 @@ while True:
         continue
 #choice 1
     if(choice==1):
+        balance=load_balance()
         print("\nYour balance: ", balance)
 #choice 2
     elif(choice==2):
+        balance = load_balance() 
         try:
             amount=int(input("enter amount to deposit: "))
         except ValueError:
@@ -115,6 +120,7 @@ while True:
             print("invalid amount")
 #choice 3
     elif(choice==3):
+        balance = load_balance() 
         try:
             amount=int(input("enter amount to withdraw: "))
         except ValueError:

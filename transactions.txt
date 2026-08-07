@@ -1,10 +1,1 @@
-
-2026-08-04 20:52:20.072235 | Deposited 4000 | Balance:5000
-2026-08-04 20:52:34.884669 | Withdrawn 2000 | Balance: 3000
-2026-08-04 21:49:38.455895 | Withdrawn 1000 | Balance: 2000
-2026-08-04 21:49:53.979538 | Withdrawn 2000 | Balance: 0
-2026-08-04 21:50:23.745519 | Deposited 2000 | Balance:2000
-2026-08-04 21:50:39.563617 | Withdrawn 2000 | Balance: 0
-2026-08-04 21:53:56.094404 | Deposited 5000 | Balance:5000
-05-08-2026 19:20 | Deposited 1000 | Balance:6000
-05-08-2026 19:20 | Withdrawn 1000 | Balance: 5000
+07-08-2026 18:38 | Deposited 2000 | Balance:3000
